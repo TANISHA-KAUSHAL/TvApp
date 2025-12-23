@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Outer glow effect -->
+    <item
+        android:left="-2dp"
+        android:top="-2dp"
+        android:right="-2dp"
+        android:bottom="-2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <corners android:radius="16dp" />
+            <stroke
+                android:width="1dp"
+                android:color="#30ffffff" />
+        </shape>
+    </item>
+    
+    <!-- Glass background with subtle transparency -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#18ffffff" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+
+</layer-list>
+
